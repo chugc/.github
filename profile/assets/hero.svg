@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Chunarughat Government College — HSC 2027">
+  <title>Chunarughat Government College — HSC Batch 2027</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"><animate attributeName="stop-color" values="#081426;#0b2b3a;#081426" dur="10s" repeatCount="indefinite"/></stop>
+      <stop offset="0.55" stop-color="#0f766e"><animate attributeName="stop-color" values="#0f766e;#115e59;#0f766e" dur="10s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#0ea5a4"><animate attributeName="stop-color" values="#0ea5a4;#0891b2;#0ea5a4" dur="10s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="underline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f59e0b"/><stop offset="0.5" stop-color="#fde68a"/><stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <rect width="1200" height="340" fill="url(#glow)"/>
+  <circle cx="111" cy="185" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="1.7s" repeatCount="indefinite"/></circle>
+<circle cx="494" cy="72" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.6s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="557" cy="176" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.3s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle cx="1061" cy="123" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.2s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="1058" cy="82" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="895" cy="59" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.1s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="1095" cy="189" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.2s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="15" cy="157" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="160" cy="176" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.7s" begin="0.9s" repeatCount="indefinite"/></circle>
+<circle cx="321" cy="165" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="1033" cy="240" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="782" cy="82" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="2.5s" repeatCount="indefinite"/></circle>
+<circle cx="649" cy="234" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.9s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="1001" cy="166" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle cx="784" cy="153" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.9s" begin="2.0s" repeatCount="indefinite"/></circle>
+<circle cx="859" cy="82" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.7s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="143" cy="153" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.6s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="297" cy="51" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle cx="471" cy="230" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.6s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="769" cy="81" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.0s" begin="2.4s" repeatCount="indefinite"/></circle>
+<circle cx="25" cy="229" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.1s" begin="2.9s" repeatCount="indefinite"/></circle>
+<circle cx="239" cy="203" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.2s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="881" cy="108" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.0s" begin="0.2s" repeatCount="indefinite"/></circle>
+<circle cx="449" cy="26" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.2s" begin="1.9s" repeatCount="indefinite"/></circle>
+<circle cx="570" cy="65" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.7s" begin="1.9s" repeatCount="indefinite"/></circle>
+<circle cx="1043" cy="105" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+<circle cx="1056" cy="143" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.0s" begin="1.1s" repeatCount="indefinite"/></circle>
+<circle cx="588" cy="249" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.9s" begin="0.1s" repeatCount="indefinite"/></circle>
+<circle cx="492" cy="46" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.8s" begin="2.7s" repeatCount="indefinite"/></circle>
+<circle cx="123" cy="43" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="807" cy="114" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="846" cy="233" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="287" cy="165" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.5s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="54" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.9s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle cx="342" cy="218" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.9s" begin="3.0s" repeatCount="indefinite"/></circle>
+<circle cx="849" cy="194" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.9s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="885" cy="167" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.3s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle cx="583" cy="98" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle cx="882" cy="188" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="685" cy="249" r="1.2" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="876" cy="222" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.4s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="294" cy="100" r="2.0" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle cx="623" cy="93" r="1.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.2s" begin="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="226" cy="171" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="4.0s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="269" cy="95" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="1.9s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle cx="415" cy="130" r="2.6" fill="#ffffff"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.3s" begin="1.9s" repeatCount="indefinite"/></circle>
+
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.35">
+    <circle cx="108" cy="78" r="26"><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="1092" cy="96" r="18"><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="1024" cy="52" r="7" fill="#fde68a" stroke="none"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="176" cy="150" r="6" fill="#99f6e4" stroke="none"><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <text x="600" y="122" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="3" fill="#ffffff">CHUNARUGHAT GOVT. COLLEGE</text>
+  <rect x="370" y="140" height="6" rx="3" fill="url(#underline)"><animate attributeName="width" values="200;460;200" dur="6s" repeatCount="indefinite"/><animate attributeName="x" values="400;370;400" dur="6s" repeatCount="indefinite"/></rect>
+  <text x="600" y="192" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="600" fill="#ccfbf1">চুনারুঘাট সরকারি কলেজ • HSC ব্যাচ ২০২৭</text>
+  <g>
+    <rect x="425" y="216" width="350" height="38" rx="19" fill="#0b1226" fill-opacity="0.55" stroke="#5eead4" stroke-opacity="0.8"/>
+    <text x="600" y="241" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#fde68a">EST. 1969 &#8226; HSC BATCH 2027</text>
+    <animate attributeName="opacity" values="1;0.72;1" dur="2.8s" repeatCount="indefinite"/>
+  </g>
+  <path d="M -200 288 q 100 -16 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 L 1600 400 L -200 400 Z" fill="#ffffff" fill-opacity="0.07"><animateTransform attributeName="transform" type="translate" values="0 0;-200 0" dur="7s" repeatCount="indefinite"/></path>
+  <path d="M -200 304 q 100 -13 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 L 1600 400 L -200 400 Z" fill="#99f6e4" fill-opacity="0.12"><animateTransform attributeName="transform" type="translate" values="-200 0;0 0" dur="10s" repeatCount="indefinite"/></path>
+  <path d="M -200 320 q 100 -10 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 L 1600 400 L -200 400 Z" fill="#ffffff" fill-opacity="0.16"><animateTransform attributeName="transform" type="translate" values="0 0;-200 0" dur="5s" repeatCount="indefinite"/></path>
+</svg>
