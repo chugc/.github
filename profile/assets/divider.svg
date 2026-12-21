@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" aria-hidden="true">
+  <path d="M -200 34 q 100 -13 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 L 1600 400 L -200 400 Z" fill="#0f766e" fill-opacity="0.18"><animateTransform attributeName="transform" type="translate" values="0 0;-200 0" dur="6s" repeatCount="indefinite"/></path>
+  <path d="M -200 44 q 100 -10 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 t 200 0 L 1600 400 L -200 400 Z" fill="#0ea5a4" fill-opacity="0.22"><animateTransform attributeName="transform" type="translate" values="-200 0;0 0" dur="9s" repeatCount="indefinite"/></path>
+</svg>
